@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Mithrandir Metrics in offseason mode: baseball field notes, lab examples, and published methods.">
+  <title>The Offseason Almanac | Mithrandir Metrics</title>
+  <link rel="stylesheet" href="./almanac.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top shell">
+    <a class="wordmark" href="#main">Mithrandir <i>Metrics</i></a>
+    <nav aria-label="Main"><a href="#archive">Archive</a><a href="#lab">Lab</a><a href="#methods">Methods</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-copy">
+        <p class="eyebrow">2026 season archive <span> / </span> Offseason edition</p>
+        <h1 id="title">The Offseason<br><em>Almanac.</em></h1>
+        <p>Baseball is between seasons. Revisit the plays, pitches, and models that made the year worth studying.</p>
+        <a class="button" href="#archive">Browse the archive</a>
+      </div>
+      <svg class="field" viewBox="0 0 380 300" aria-hidden="true">
+        <defs><pattern id="field-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#82d5df" stroke-opacity=".15"/></pattern></defs>
+        <rect width="380" height="300" fill="url(#field-grid)"/>
+        <g fill="none" stroke="#82d5df" stroke-width="1.3">
+          <path d="M190 262 38 110a215 215 0 0 1 304 0Z" fill="#59c5d9" fill-opacity=".06"/>
+          <path d="m190 262-61-61 61-61 61 61Z" fill="#59c5d9" fill-opacity=".13"/>
+          <path d="M111 183a112 112 0 0 1 158 0M70 142a170 170 0 0 1 240 0" opacity=".45" stroke-dasharray="4 6"/>
+          <circle cx="190" cy="201" r="18" opacity=".4"/><circle cx="190" cy="201" r="4" fill="#82d5df"/>
+        </g>
+        <g fill="#ecdec4"><rect x="186" y="136" width="8" height="8" transform="rotate(45 190 140)"/><rect x="125" y="197" width="8" height="8" transform="rotate(45 129 201)"/><rect x="247" y="197" width="8" height="8" transform="rotate(45 251 201)"/><path d="M186 259h8v5l-4 3-4-3z"/></g>
+      </svg>
+    </section>
+    <aside class="status"><strong>Offseason archive</strong><span>Read-only 2026 examples. Live updates, daily betting boards and on-demand tools are paused in this edition.</span></aside>
+    <section id="archive" class="section" aria-labelledby="archive-title">
+      <p class="eyebrow">The season in review</p>
+      <h2 id="archive-title">From the field notes</h2>
+      <div class="cards">
+        <article><p class="eyebrow">Pitch Lab</p><h3>When two pitches look like one</h3><p>Ryan Helsley’s four-seamer and slider illustrate why a hitter’s decision point matters more than the view from behind home plate.</p><a href="#lab">See the pitch comparison</a></article>
+        <article><p class="eyebrow">Swing Lab</p><h3>What a flatter swing changes</h3><p>The Bo Bichette example contrasts a measured −2° attack angle with a modeled 12° target. That target is a recommendation, not a measured change.</p><a href="#swing">Read the swing example</a></article>
+        <article><p class="eyebrow">The Mirror</p><h3>How a game forecast moves</h3><p>Score, inning, outs, baserunners, and pitcher workload change the outlook. The Mirror simulates the rest of the game from that new state.</p><a href="#mirror">Read the method</a></article>
+      </div>
+    </section>
+    <section id="lab" class="section feature" aria-labelledby="lab-title">
+      <div><p class="eyebrow">Lab exhibit <span> / </span> Ryan Helsley</p><h2 id="lab-title">A small gap. Then a big one.</h2><p>In this archived example, the four-seam fastball and slider are about 0.3 inches apart at the hitter’s commit point. By the plate, they’re 18.3 inches apart.</p><p class="note">Published Mithrandir pitch-tunnel example. The chart compares separation, not pitch trajectories.</p></div>
+      <figure aria-label="Linear comparison: 0.3 inches at commit, 18.3 inches at the plate">
+        <figcaption>Pitch separation <span>inches</span></figcaption>
+        <div class="reading"><span>At commit</span><strong>0.3″</strong></div><div class="rail"><div class="bar small"></div></div>
+        <div class="reading"><span>At the plate</span><strong>18.3″</strong></div><div class="rail"><div class="bar large"></div></div>
+        <div class="axis"><span>0</span><span>5</span><span>10</span><span>15</span><span>20</span></div>
+      </figure>
+    </section>
+    <section id="swing" class="section feature" aria-labelledby="swing-title">
+      <div><p class="eyebrow">Lab exhibit <span> / </span> Bo Bichette</p><h2 id="swing-title">A flatter path, drawn to scale.</h2><p>The Swing Lab example starts with a measured −2° attack angle and shows how a 12° target would change the bat’s approach. The target is a model suggestion to investigate, not a claim Bichette changed his swing.</p><p class="note">Attack angle describes the bat’s path. Launch angle describes where the ball goes after contact.</p></div>
+      <figure class="swing">
+        <figcaption>Swing angle comparison <span>side view</span></figcaption>
+        <svg viewBox="0 0 340 168" role="img" aria-label="From the same origin, measured bat path slopes 2 degrees down and modeled target slopes 12 degrees up.">
+          <path d="M24 103H318" stroke="#766b5b" stroke-dasharray="4 5"/>
+          <path d="m24 103 267 9.3" stroke="#ebbb71" stroke-width="3"/>
+          <path d="m24 103 267-56.75" stroke="#84d7e4" stroke-width="3" stroke-dasharray="7 5"/>
+          <circle cx="24" cy="103" r="4" fill="#f0e8d9"/>
+          <text x="291" y="34" text-anchor="end" fill="#84d7e4">12° target</text>
+          <text x="291" y="138" text-anchor="end" fill="#ebbb71">−2° measured</text>
+        </svg>
+      </figure>
+    </section>
+    <section id="methods" class="section" aria-labelledby="methods-title">
+      <p class="eyebrow">Methods notebook</p><h2 id="methods-title">How to read the numbers</h2>
+      <div class="cards">
+        <article id="mirror"><h3>Simulations are distributions</h3><p>The Mirror runs many possible endings. A win probability is the share of simulated paths that finish in a win, not a prediction that one particular sequence will happen.</p></article>
+        <article><h3>Calibration is a reality check</h3><p>If a model calls a group of outcomes 20% likely, roughly one in five should occur over a large enough sample. Check that against outcomes the model didn’t train on.</p></article>
+        <article><h3>Three model approaches</h3><p>Palantir anchors to projections; Fangorn looks for nonlinear interactions; Valinor focuses on probability calibration. Agreement doesn’t make a prediction certain.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="shell"><span>Mithrandir Metrics · 2026 offseason archive</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
